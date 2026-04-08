@@ -1,0 +1,12 @@
+2026-04-07 16:58:15,288-ERROR-Error fectching page: HTTPSConnectionPool(host='example.com', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1017)')))
+2026-04-07 17:05:35,397-INFO-Successfully fetched :https://httpbin.org/html
+2026-04-07 17:07:57,512-INFO-Successfully fetched :https://httpbin.org/html
+2026-04-07 17:11:57,369-INFO-Successfully fetched :https://httpbin.org/html
+2026-04-07 17:14:28,443-ERROR-Error fectching page: HTTPSConnectionPool(host='example.com', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1017)')))
+2026-04-07 17:19:38,871-ERROR-Error fectching page: HTTPSConnectionPool(host='example.com', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1017)')))
+2026-04-07 17:23:25,131-INFO-Successfully fetched :https://example.com
+2026-04-07 18:00:19,577-ERROR-Error fectching page: 403 Client Error: Forbidden for url: https://www.indeed.com/jobs?q=data+analyst
+2026-04-07 18:13:37,180-INFO-Successfully fetched :https://remoteok.com/remote-data-jobs
+2026-04-07 18:20:25,579-INFO-Successfully fetched :https://remoteok.com/remote-data-jobs
+2026-04-07 18:26:58,819-ERROR-Error parsing jobs: name 'requests' is not defined
+2026-04-07 18:28:55,957-ERROR-Error parsing jobs: name 'requests' is not defined
